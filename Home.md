@@ -3,5 +3,5 @@
 - [Javascript](https://github.com/12orange/labs/wiki/Javascript)
 - [Clean-Code](https://github.com/12orange/labs/wiki/Clean-Code)
 - [Algorithm](https://github.com/12orange/labs/wiki/Algorithm)
-- Machine-Learning
+- [Machine-Learning](https://github.com/12orange/labs/wiki/Machine-Learning)
 - Design-Pattern
