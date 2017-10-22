@@ -4,4 +4,4 @@
 - [Clean-Code](https://github.com/12orange/labs/wiki/Clean-Code)
 - [Algorithm](https://github.com/12orange/labs/wiki/Algorithm)
 - [Machine-Learning](https://github.com/12orange/labs/wiki/Machine-Learning)
-- Design-Pattern
+- [Design-Pattern](https://github.com/12orange/labs/wiki/Design-Pattern)
