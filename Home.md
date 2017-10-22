@@ -1,5 +1,5 @@
 # purpose
-- [ ] Hadoop
+- [x] Hadoop
 - [ ] Javascript
 - [ ] Clean-Code
 - [ ] Algorithm
