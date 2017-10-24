@@ -1,16 +1,16 @@
 # [Home](https://github.com/12orange/labs/wiki)
 
-### [Hadoop](https://github.com/12orange/labs/wiki/Hadoop)
+- [Hadoop](https://github.com/12orange/labs/wiki/Hadoop)
 
-### [Javascript](https://github.com/12orange/labs/wiki/Javascript)
+- [Javascript](https://github.com/12orange/labs/wiki/Javascript)
 
-### [Clean-Code](https://github.com/12orange/labs/wiki/Clean-Code)
+- [Clean-Code](https://github.com/12orange/labs/wiki/Clean-Code)
 
-### [Algorithm](https://github.com/12orange/labs/wiki/Algorithm)
+- [Algorithm](https://github.com/12orange/labs/wiki/Algorithm)
 
-### [Machine-Learning](https://github.com/12orange/labs/wiki/Machine-Learning)
+- [Machine-Learning](https://github.com/12orange/labs/wiki/Machine-Learning)
 
-### [Design-Pattern](https://github.com/12orange/labs/wiki/Design-Pattern)
+- [Design-Pattern](https://github.com/12orange/labs/wiki/Design-Pattern)
 
-### [Recommendation-Systems](https://github.com/12orange/labs/wiki/Recommendation-Systems)
-- [k-nn](https://github.com/12orange/labs/wiki/k-nn)
+- [Recommendation-Systems](https://github.com/12orange/labs/wiki/Recommendation-Systems)
+  - [k-nn](https://github.com/12orange/labs/wiki/k-nn)
