@@ -1,6 +1,6 @@
 # What is MongoDB ?
 - 가장 유명한 NoSQL DBMS.
-- 문서를 document로 저장한다.
+- 데이터를 BSON(Binary JSON) 문서 형태로 저장한다.
 
 so.. what is NoSQL ?
 
