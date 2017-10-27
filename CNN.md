@@ -1,4 +1,4 @@
-#CNN(Convolution Neural Network; 합성곱 신경망)
+# CNN(Convolution Neural Network; 합성곱 신경망)
 - 이미지 인식, 음성 인식, 자연어 처리 분야에서 사용됨
 - 2D 컨볼루션의 경우, 2차원의 평면 행렬에서 '지정한 영역의 값(윈도우)'들을 하나의 값으로 압축한다.
 
