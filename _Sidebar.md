@@ -8,6 +8,8 @@
 
 - [Algorithm](https://github.com/12orange/labs/wiki/Algorithm)
 
+- [Data Mining](https://github.com/12orange/labs/wiki/Data-Mining)
+
 - [Machine-Learning](https://github.com/12orange/labs/wiki/Machine-Learning)
   - [Tensorflow](https://github.com/12orange/labs/wiki/Tensorflow)
   - [CNN](https://github.com/12orange/labs/wiki/CNN)
