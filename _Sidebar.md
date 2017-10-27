@@ -10,6 +10,7 @@
 
 - [Machine-Learning](https://github.com/12orange/labs/wiki/Machine-Learning)
   - [Tensorflow](https://github.com/12orange/labs/wiki/Tensorflow)
+  - [CNN](https://github.com/12orange/labs/wiki/CNN)
 - [Design-Pattern](https://github.com/12orange/labs/wiki/Design-Pattern)
 
 - [Recommendation-Systems](https://github.com/12orange/labs/wiki/Recommendation-Systems)
