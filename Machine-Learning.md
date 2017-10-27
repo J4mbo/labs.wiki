@@ -1,2 +1,2 @@
 # index
--(CNN)[https://github.com/12orange/labs/wiki/CNN]
+-[CNN](https://github.com/12orange/labs/wiki/CNN)
