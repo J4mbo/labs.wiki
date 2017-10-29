@@ -1,2 +1,2 @@
-[KMeans Clustering]()
-[Hierarchical Clustering]()
+- [KMeans Clustering](https://github.com/12orange/labs/wiki/KMeans-Clustering)
+- [Hierarchical Clustering]()
