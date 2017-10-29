@@ -3,5 +3,5 @@
  - Regression
  - Classification
  ### Descriptive
- - Clustering
+ - [Clustering](https://github.com/12orange/labs/wiki/Clustering)
  - Association Rule
