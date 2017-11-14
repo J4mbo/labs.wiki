@@ -15,5 +15,8 @@
   - disk1(A, B, C, Cp), disk2(A, B, Bp, C), disk3(A, Ap, B, C) 와 같이 구성
   - 2개 이상이 고장나면 복구불가
   - DB는 절대로 RAID5로 하면 안됨
+- RAID 6
+  - RAID 5에서, N-2만큼을 패리티로 두는 방식.
+  - 2개 고장 까지 복구 가능
 
 # LVM(Logical Volume Manager)
