@@ -9,8 +9,11 @@
 # HTML에서 JavaScript 로드하기
 ## HTML에서 JavaScript를 로드하는 방법은 크게 세가지 종류.
 - **inline**
+  - <bla bla... 'onclick'="bla bla..">
 - **<script>** 내부에 정의
+  - <script> bla bla... </script>
 - **외부 파일로 분리**
+  - <script src="~~.js"></script>
   - (아주 간단한 프로젝트가 아닌 이상 이 방법이 대부분의 경우 가장 좋은 방법일 것 같다)
   - (html과 js파일의 결합도를 낮추고, js의 재사용성을 높일 수 있다)
   - (브라우저 캐시로 인해 같은 내용-외부파일로 분리하지 않는 경우 html 안에서 중복되어 표현된 내용-을 중복 로드하지 않아 로드 속도도 현저히 빨라질 것이다)
