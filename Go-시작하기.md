@@ -3,7 +3,7 @@
 - [병행 프로그래밍](https://github.com/12orange/labs/wiki/Go-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0#%EB%B3%91%ED%96%89-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D)
 - [정적 타입 언어 + 동적 프로그래밍](https://github.com/12orange/labs/wiki/Go-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0#static--dynamic)
 - [쉬운 협업](https://github.com/12orange/labs/wiki/Go-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0#%EC%89%AC%EC%9A%B4-%ED%98%91%EC%97%85)
-- 가비지 컬렉션 제공
+- [가비지 컬렉션 제공](https://github.com/12orange/labs/wiki/Go-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0#%EA%B0%80%EB%B9%84%EC%A7%80-%EC%BB%AC%EB%A0%89%EC%85%98)
 - 빠른 컴파일과 실행 속도
 
 
