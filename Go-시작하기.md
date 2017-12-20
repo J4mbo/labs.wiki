@@ -7,6 +7,9 @@
 - [빠른 컴파일과 실행 속도](https://github.com/12orange/labs/wiki/Go-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0#%EB%B9%A0%EB%A5%B8-%EC%BB%B4%ED%8C%8C%EC%9D%BC%EA%B3%BC-%EC%8B%A4%ED%96%89-%EC%86%8D%EB%8F%84)
 
 
+***
+
+
 ## 간결하고 유연한 문법
 > Go는 간결하고 유연한 타입 시스템으로 객체 지향을 표현한다.
 
