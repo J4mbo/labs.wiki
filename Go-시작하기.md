@@ -4,7 +4,7 @@
 - [정적 타입 언어 + 동적 프로그래밍](https://github.com/12orange/labs/wiki/Go-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0#static--dynamic)
 - [쉬운 협업](https://github.com/12orange/labs/wiki/Go-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0#%EC%89%AC%EC%9A%B4-%ED%98%91%EC%97%85)
 - [가비지 컬렉션 제공](https://github.com/12orange/labs/wiki/Go-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0#%EA%B0%80%EB%B9%84%EC%A7%80-%EC%BB%AC%EB%A0%89%EC%85%98)
-- 빠른 컴파일과 실행 속도
+- [빠른 컴파일과 실행 속도](https://github.com/12orange/labs/wiki/Go-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0#%EB%B9%A0%EB%A5%B8-%EC%BB%B4%ED%8C%8C%EC%9D%BC%EA%B3%BC-%EC%8B%A4%ED%96%89-%EC%86%8D%EB%8F%84)
 
 
 ## 간결하고 유연한 문법
