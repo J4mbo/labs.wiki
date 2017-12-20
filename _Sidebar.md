@@ -19,3 +19,4 @@
   - [k-nn](https://github.com/12orange/labs/wiki/k-nn)
 
 - [MongoDB](https://github.com/12orange/labs/wiki/MongoDB)
+- [Go](https://github.com/12orange/labs/wiki/Go)
