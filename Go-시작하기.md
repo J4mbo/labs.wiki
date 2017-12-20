@@ -1,5 +1,5 @@
 ## Go의 특징
-- 간결하고 유연한 문법
+- [간결하고 유연한 문법](https://github.com/12orange/labs/wiki/Go-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0#%EA%B0%84%EA%B2%B0%ED%95%98%EA%B3%A0-%EC%9C%A0%EC%97%B0%ED%95%9C-%EB%AC%B8%EB%B2%95)
 - 병행 프로그래밍
 - 정적 타입 언어
 - 동적 프로그래밍
