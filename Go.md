@@ -1,5 +1,5 @@
 index
- - Go 시작하기
+ - [Go 시작하기](https://github.com/12orange/labs/wiki/Go-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)
  - 기본 문법
  - 데이터 타입
  - 객체 지향 프로그래밍
