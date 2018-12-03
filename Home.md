@@ -10,4 +10,4 @@
 - [MongoDB](https://github.com/12orange/labs/wiki/MongoDB)
 - [RAID and LVM](https://github.com/12orange/labs/wiki/RAID-and-LVM)
 - [Go](https://github.com/12orange/labs/wiki/Go)
-- [Server]()
+- [Server](https://github.com/J4mbo/labs/wiki/Server)
